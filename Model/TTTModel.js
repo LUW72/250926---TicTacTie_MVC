@@ -53,22 +53,56 @@ export default class TTTModel
         for (let i = 0; i < this.#ticTacLista.length; i++) 
         {
             if((this.#ticTacLista[0] == "X" && this.#ticTacLista[1] == "X" && this.#ticTacLista[2] == "X") || 
-                (this.#ticTacLista[3] == "X" && this.#ticTacLista[4] == "X" && this.#ticTacLista[5] == "X") ||
-                (this.#ticTacLista[6] == "X" && this.#ticTacLista[7] == "X" && this.#ticTacLista[8] == "X")        
-                )
+            (this.#ticTacLista[3] == "X" && this.#ticTacLista[4] == "X" && this.#ticTacLista[5] == "X") ||
+            (this.#ticTacLista[6] == "X" && this.#ticTacLista[7] == "X" && this.#ticTacLista[8] == "X"))        
             {
                 this.#vegeVanE = 1;
                 return 1;
             }
-            if(( this.#ticTacLista[0] == "O" && this.#ticTacLista[1] == "O" && this.#ticTacLista[2] == "O") || 
-                (this.#ticTacLista[3] == "O" && this.#ticTacLista[4] == "O" && this.#ticTacLista[5] == "O") ||
-                (this.#ticTacLista[6] == "O" && this.#ticTacLista[7] == "O" && this.#ticTacLista[8] == "O")        
-                )
+            if((this.#ticTacLista[0] == "O" && this.#ticTacLista[1] == "O" && this.#ticTacLista[2] == "O") || 
+            (this.#ticTacLista[3] == "O" && this.#ticTacLista[4] == "O" && this.#ticTacLista[5] == "O") ||
+            (this.#ticTacLista[6] == "O" && this.#ticTacLista[7] == "O" && this.#ticTacLista[8] == "O"))        
             {
                 this.#vegeVanE = 2;
                 return 2;
-            }            
-            
+            }    
+
+            if((this.#ticTacLista[0] == "X" && this.#ticTacLista[3] == "X" && this.#ticTacLista[6] == "X") || 
+            (this.#ticTacLista[1] == "X" && this.#ticTacLista[4] == "X" && this.#ticTacLista[7] == "X") ||
+            (this.#ticTacLista[2] == "X" && this.#ticTacLista[5] == "X" && this.#ticTacLista[8] == "X"))        
+            {
+                this.#vegeVanE = 1;
+                return 1;
+            }
+            if((this.#ticTacLista[0] == "O" && this.#ticTacLista[3] == "O" && this.#ticTacLista[6] == "O") || 
+            (this.#ticTacLista[1] == "O" && this.#ticTacLista[4] == "O" && this.#ticTacLista[7] == "O") ||
+            (this.#ticTacLista[2] == "O" && this.#ticTacLista[5] == "O" && this.#ticTacLista[8] == "O"))        
+            {
+                this.#vegeVanE = 2;
+                return 2;
+            }    
+
+            if((this.#ticTacLista[0] == "X" && this.#ticTacLista[4] == "X" && this.#ticTacLista[8] == "X") || 
+            (this.#ticTacLista[2] == "X" && this.#ticTacLista[4] == "X" && this.#ticTacLista[6] == "X"))        
+            {
+                this.#vegeVanE = 1;
+                return 1;
+            }
+            if((this.#ticTacLista[0] == "O" && this.#ticTacLista[4] == "O" && this.#ticTacLista[8] == "O") || 
+            (this.#ticTacLista[2] == "O" && this.#ticTacLista[4] == "O" && this.#ticTacLista[6] == "O"))        
+            {
+                this.#vegeVanE = 2;
+                return 2;
+            }    
+
+            if(this.#ticTacLista.every(elem => elem !== " ")) 
+            {
+                this.#vegeVanE = 3;
+                return 3;
+            }
+
+            this.#vegeVanE = 0;
+            return 0;  
             
         }
             

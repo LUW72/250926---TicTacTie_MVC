@@ -67,18 +67,18 @@ export default class TTTController
             case 1:
                 console.log("X nyert")
                 this.#jatekAdatok.frissit(this.#jatekosNevek.getXjatekosNeve() + " nyert! (X)")
-                    
-                setTimeout(() => this.jatekterUjra(), 3000);
+
+                setTimeout(() => this.jatekterUjra(), 1500);
                 break;            
             case 2:
                 console.log("Y nyert")
                 this.#jatekAdatok.frissit(this.#jatekosNevek.getOjatekosNeve() + " nyert! (O)")
-                setTimeout(() => this.jatekterUjra(), 3000);
+                setTimeout(() => this.jatekterUjra(), 1500);
                 break;                
             case 3:
                 console.log("Döntetlen")
                 this.#jatekAdatok.frissit("Az állás döntetlen!")
-                setTimeout(() => this.jatekterUjra(), 3000);
+                setTimeout(() => this.jatekterUjra(), 1500);
                 break;                    
         }
     }
