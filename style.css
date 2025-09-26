@@ -1,0 +1,88 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body 
+{
+    background-color: #f9f9f9;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 20px;
+    padding: 20px;
+}
+
+
+.nevek {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.nevek input {
+    padding: 6px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.jatekAllapot {
+    font-size: 1.2rem;
+    color: #000000;
+    font-weight: bold;
+    text-align: center;
+}
+
+
+footer {
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    font-size: 0.8rem;
+    color: #666;
+    padding: 8px 0;
+
+    border-top: 1px solid #ddd;
+}
+
+article {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+    gap: 10px;
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px rgb(0 0 0 / 0.1);
+}
+
+.mezo 
+{
+    background-color: #fafafa;
+    border: 2px solid #ccc;
+    border-radius: 6px;
+    font-size: 2.5rem;
+
+    font-weight: 700;
+    color: #333;
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+
+.mezo:hover {
+    background-color: #e6f0ff;
+    border-color: #3a86ff;
+}
+
